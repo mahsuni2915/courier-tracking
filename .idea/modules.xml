@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/courier-tracking.iml" filepath="$PROJECT_DIR$/.idea/courier-tracking.iml" />
+      <module fileurl="file://$PROJECT_DIR$/distance-service/distance-service.iml" filepath="$PROJECT_DIR$/distance-service/distance-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ingestion-service/ingestion-service.iml" filepath="$PROJECT_DIR$/ingestion-service/ingestion-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tracking-service/tracking-service.iml" filepath="$PROJECT_DIR$/tracking-service/tracking-service.iml" />
+    </modules>
+  </component>
+</project>
