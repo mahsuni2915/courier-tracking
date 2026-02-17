@@ -7,7 +7,7 @@ mikroservis tabanlı bir sistemdir.
 
 - Kurye konumları HTTP üzerinden alınır
 - Kafka üzerinden event olarak yayınlanır
-- Migros mağazalarına **100 metre** mesafeye giren kuryeler tespit edilir
+- X mağazalarına **100 metre** mesafeye giren kuryeler tespit edilir
 - Aynı mağazaya **1 dakikadan kısa sürede** tekrar giriş **yeni giriş sayılmaz**
 - Kurye bazında **toplam kat edilen mesafe** hesaplanır
 - Hatalı mesajlar **Dead Letter Queue (DLT)**’ye düşer
